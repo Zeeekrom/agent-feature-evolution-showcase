@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**How coding-agent features mature, one capability at a time, with an official source for every step**
+**How coding-agent features mature, one capability at a time, with an official source for every step**. **Research**: no finished records yet.
+
+| | |
+|---|---|
+| **Problem** | A coding-agent feature is rarely complete when it ships, but official changelogs are written by release, so one feature's story is scattered across dozens of versions and rarely says how it worked before or why it changed. |
+| **What I built** | A plan and a record format that follows one capability at a time across the tools: how it worked before, how it works now, which version changed it, and why, each step linked to an official source. So far, 3 sample entries for one capability; no capability page is finished. |
+| **Key choice** | Record by capability, not by release the way changelogs and trackers do. Only first-hand sources (official changelog, documentation, release record) count as evidence, and each "why" is marked as the vendor's own words or my inference. I chose not to build on an existing tracker. |
+| **Results** | No finished results yet: 0 capability pages as of 14 December. The 3 sample entries all cover one capability (Claude Code's undo), and each was checked against the official changelog. |
+| **My part, AI's part** | Claude Code surveyed existing work and drafted the plan and the sample entries. I set the question, the scope and the sourcing rules, and accept or reject every change. |
+| **What went wrong, and limits** | An existing tracker I checked dated one feature's first appearance about 9 months late, so second-hand sources only point me to where to look and everything is checked against the official text. Limits: a "why" is often only an inference, and this records changes; it does not test or rank the tools. |
+| **Tools** | Claude Code · official changelogs · npm and GitHub release dates |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
