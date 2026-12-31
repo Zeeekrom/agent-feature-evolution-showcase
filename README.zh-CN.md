@@ -14,6 +14,10 @@
 | **出过的问题和局限** | 我查过的一个现成整理网站，把某个功能的首次出现记晚了约 9 个月，所以二手来源只用来找线索，一切都对官方原文核实。局限：「为什么改」常常只能推测；这里只记演变，不测试、不给工具排名。 |
 | **用了什么** | Claude Code · 官方更新日志 · npm 和 GitHub 的发布时间 |
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >

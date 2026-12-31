@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | An existing tracker I checked dated one feature's first appearance about 9 months late, so second-hand sources only point me to where to look and everything is checked against the official text. Limits: a "why" is often only an inference, and this records changes; it does not test or rank the tools. |
 | **Tools** | Claude Code · official changelogs · npm and GitHub release dates |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
