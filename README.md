@@ -10,7 +10,6 @@
 | **What I built** | A plan and a record format that follows one capability at a time across the tools: how it worked before, how it works now, which version changed it, and why, each step linked to an official source. So far, 3 sample entries for one capability; no capability page is finished. |
 | **Key choice** | Record by capability, not by release the way changelogs and trackers do. Only first-hand sources (official changelog, documentation, release record) count as evidence, and each "why" is marked as the vendor's own words or my inference. |
 | **Results** | No finished results yet: 0 capability pages as of 21 December. The 3 sample entries all cover one capability (Claude Code's undo), and each was checked against the official changelog. |
-| **My part, AI's part** | Claude Code surveyed existing work and drafted the plan and the sample entries. I set the question, the scope and the sourcing rules, and accept or reject every change. |
 | **What went wrong, and limits** | An existing tracker I checked dated one feature's first appearance about 9 months late, so second-hand sources only point me to where to look and everything is checked against the official text. Limits: a "why" is often only an inference, and this records changes; it does not test or rank the tools. |
 | **Tools** | Claude Code · official changelogs · npm and GitHub release dates |
 
